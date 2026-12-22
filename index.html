@@ -1,45 +1,87 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Cloud Hosted Website</title>
+    <title>CloudHost - Static Website Hosting</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h2>My Website</h2>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+<header>
+    <div class="logo">☁ CloudHost</div>
 
-    <section id="home" class="hero">
-        <h1>Welcome to My Website</h1>
-        <p>This website is hosted on the cloud!</p>
-        <button onclick="showMessage()">Click Here</button>
-        <p id="message"></p>
-    </section>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <section id="about">
-        <h2>About This Project</h2>
-        <p>This is a Static Website Hosting project
-        developed using HTML, CSS and JavaScript.</p>
-    </section>
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="tagline">WELCOME TO THE CLOUD</p>
+        <h1>Static Website Hosting</h1>
+        <p>
+            Experience fast, secure and reliable website hosting
+            powered by cloud technology.
+        </p>
+        <a href="#about" class="btn">Explore More →</a>
+    </div>
+</section>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>Email: example@gmail.com</p>
-    </section>
+<section id="about" class="about">
+    <p class="small-title">ABOUT OUR PROJECT</p>
+    <h2>What is Cloud Hosting?</h2>
+    <p class="description">
+        Static Website Hosting is a cloud computing project
+        developed using HTML, CSS and JavaScript.
+        This website is hosted using GitHub Pages,
+        allowing users to access it from anywhere through the internet.
+    </p>
+</section>
 
-    <footer>
-        <p>© 2026 My Website. All Rights Reserved.</p>
-    </footer>
+<section id="features" class="features">
+    <p class="small-title">WHAT WE OFFER</p>
+    <h2>Our Key Features</h2>
 
-    <script src="script.js"></script>
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <div class="icon">☁</div>
+            <h3>Cloud Hosting</h3>
+            <p>Host static websites online using GitHub Pages.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">🔒</div>
+            <h3>Secure Access</h3>
+            <p>Access website content securely through HTTPS.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Fast Performance</h3>
+            <p>Deliver website content through reliable hosting.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <p class="small-title">GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+    <p>Email: Cloudhost@gmail.com</p>
+    <p>Thank you for visiting CloudHost!</p>
+</section>
+
+<footer>
+    <p>© 2026 CloudHost | Static Website Hosting Project</p>
+    <p>Designed with 💜</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
